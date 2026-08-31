@@ -1,21 +1,21 @@
-# 🤖 AI-Powered Daily Trend Research & Content Generation Agent
+#  AI-Powered Daily Trend Research & Content Generation Agent
 
 An autonomous AI agent that researches the latest AI and technology trends from the web and automatically generates platform-specific social media content for **LinkedIn**, **Instagram**, and **Twitter/X**.
 
 ---
 
-## ✨ Features
+##  Features
 
-- 🔍 **Real-time Web Research** — Uses Tavily to search and retrieve current AI trends
-- 🤖 **LangChain Agent** — Autonomous reasoning and tool usage with LangChain
-- 📝 **Multi-Platform Content** — Generates LinkedIn posts, Instagram captions, and Twitter/X threads
-- 💾 **Auto Report Saving** — Saves daily JSON reports to the `reports/` folder
-- 🌐 **Streamlit UI** — Clean web interface to generate content on demand
-- ⏰ **Scheduler** — Automatically runs the agent on a schedule
+-  **Real-time Web Research** — Uses Tavily to search and retrieve current AI trends
+-  **LangChain Agent** — Autonomous reasoning and tool usage with LangChain
+-  **Multi-Platform Content** — Generates LinkedIn posts, Instagram captions, and Twitter/X threads
+-  **Auto Report Saving** — Saves daily JSON reports to the `reports/` folder
+-  **Streamlit UI** — Clean web interface to generate content on demand
+-  **Scheduler** — Automatically runs the agent on a schedule
 
 ---
 
-## 🏗️ Project Structure
+##  Project Structure
 
 ```
 ├── agent.py          # Core LangChain agent with Tavily search tool
@@ -28,7 +28,7 @@ An autonomous AI agent that researches the latest AI and technology trends from 
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### 1. Clone the Repository
 
@@ -52,7 +52,7 @@ TAVILY_API_KEY=your_tavily_api_key_here
 OLLAMA_API_KEY=your_ollama_api_key_here
 ```
 
-> ⚠️ **Never commit your `.env` file to GitHub!**
+>  **Never commit your `.env` file to GitHub!**
 
 ### 4. Run the Streamlit App
 
@@ -74,7 +74,7 @@ python scheduler.py
 
 ---
 
-## 🔑 API Keys Required
+##  API Keys Required
 
 | Service | Purpose | Get API Key |
 |---------|---------|-------------|
@@ -107,7 +107,7 @@ The agent returns structured JSON:
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **[LangChain](https://langchain.com)** — Agent framework
 - **[Tavily](https://tavily.com)** — Real-time web search
@@ -117,6 +117,6 @@ The agent returns structured JSON:
 
 ---
 
-## 📜 License
+##  License
 
 MIT License — feel free to use and modify.
